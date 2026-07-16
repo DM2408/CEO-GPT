@@ -65,7 +65,10 @@ Wir bauen den Mitarbeiter in Teilen auf. Jeder Teil ist für sich nützlich, und
 ```
 .
 ├── CLAUDE.md                # Diese Datei, Anleitung für deinen Mitarbeiter
+├── HISTORY.md               # Logbuch: was wurde gebaut, wann
 ├── .env                     # API-Keys und Zugänge (nie committen)
+├── .env.example             # Öffentliche Vorlage, welche Keys gebraucht werden
+├── .gitignore               # Schützt Secrets davor, zu GitHub hochzuwandern
 ├── .claude/
 │   └── commands/            # Slash-Befehle die dein Mitarbeiter ausführt
 │       ├── prime.md         # /prime: Sitzung starten
@@ -73,14 +76,19 @@ Wir bauen den Mitarbeiter in Teilen auf. Jeder Teil ist für sich nützlich, und
 │       ├── create-plan.md   # /create-plan: Plan schreiben
 │       ├── implement.md     # /implement: Plan ausführen
 │       ├── share.md         # /share: System weitergeben
-│       └── task-audit.md    # /task-audit: Aufgaben kartieren
+│       ├── task-audit.md    # /task-audit: Aufgaben kartieren
+│       └── commit.md        # /commit: Arbeit speichern, Doku und Logbuch fortschreiben
 ├── context/                 # Was dein Mitarbeiter über dich weiß
 │   ├── business-info.md     # Was dein Business macht
 │   ├── personal-info.md     # Wer du bist, deine Rolle
 │   ├── strategy.md          # Aktuelle Prioritäten und Ziele
 │   ├── current-data.md      # Wichtige Zahlen und Lage
 │   └── import/              # Dokumente reinwerfen für Mitarbeiter-Analyse
+├── docs/                    # Technische Doku, die sich dein Mitarbeiter selbst schreibt
+│   ├── _index.md            # Routing-Index, welche Doku zu welchem System gehört
+│   └── _templates/          # Vorlagen für System- und Integrations-Dokus
 ├── module-installs/         # Fähigkeiten zum Einrichten
+│   └── absicherung/         # Versionskontrolle, Backup, Doku-System (installiert)
 ├── plans/                   # Pläne aus /create-plan
 ├── outputs/                 # Fertige Arbeit, Reports, Analysen
 ├── reference/               # Vorlagen und wiederverwendbare Muster
@@ -92,6 +100,7 @@ Wir bauen den Mitarbeiter in Teilen auf. Jeder Teil ist für sich nützlich, und
 |---|---|
 | `context/` | Wer du bist, was dein Business macht, was du gerade willst. Wird bei `/prime` gelesen. |
 | `context/import/` | Dokumente reinwerfen (Pläne, ChatGPT-Exporte, Notion-Notizen), dein Mitarbeiter liest sie ein. |
+| `docs/` | Technische Dokus, die dein Mitarbeiter beim Bauen von Systemen selbst anlegt und pflegt. |
 | `module-installs/` | Hier wohnen die Fähigkeiten zum Einrichten. Mit `/install module-installs/{name}` aktivieren. |
 | `plans/` | Detail-Pläne. Erstellt von `/create-plan`, ausgeführt von `/implement`. |
 | `outputs/` | Ergebnisse, Analysen, Reports. |
@@ -159,6 +168,10 @@ Beispiel: `/share die Daten-Pipeline`
 
 Geführtes Interview, das jede wiederkehrende Aufgabe in deinem Business kartiert. Ergebnis ist eine Übersicht mit Bewertung pro Aufgabe (voll automatisierbar, teilweise, noch nicht, nur Mensch). Das ist die Grundlage für den Hand-Teil.
 
+### /commit
+
+Speichert deine Arbeit als Git-Commit, hält die Doku in `docs/` aktuell und schreibt `HISTORY.md` fort, alles in einem Schritt. Nutz das am Ende jeder Session oder nach einem sinnvollen Stück Arbeit. Fragt vor jedem Push nach.
+
 ---
 
 ## Erste Schritte
@@ -197,7 +210,8 @@ Wenn ja, dann pflegen. Diese Datei muss immer den aktuellen Stand deines CEO-GPT
 4. **Planen.** `/create-plan` vor größeren Änderungen.
 5. **Ausführen.** `/implement` setzt den Plan um.
 6. **Teilen.** `/share` packt Systeme zum Weitergeben.
-7. **Pflege.** Der Mitarbeiter hält CLAUDE.md und `context/` aktuell.
+7. **Speichern.** `/commit` am Ende der Session, sichert Arbeit, Doku und Logbuch, fragt vor dem Push.
+8. **Pflege.** Der Mitarbeiter hält CLAUDE.md und `context/` aktuell.
 
 ---
 
