@@ -14,7 +14,7 @@
 
 | Bedingung | Doku | Zusammenfassung |
 |---|---|---|
-| _(Dokus erscheinen hier, sobald du Systeme baust, der /commit Befehl trägt sie automatisch ein)_ | | |
+| Arbeit an Meeting-Suche, Fireflies-Sammler oder Unternehmens-Tagging von Meetings | `docs/intelligenz-meeting-datenbank.md` | Zieht Fireflies-Mitschriften in `data/intel.db`, taggt nach Unternehmen, läuft alle 4h automatisch |
 
 ## Integrationen
 
