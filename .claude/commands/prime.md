@@ -11,6 +11,7 @@
 5. Wenn `context/import/` Dateien enthält, schau auch dort rein
 6. `HISTORY.md`: CEO-GPT-Logbuch (was wurde gebaut, wann, von wem)
 7. `docs/_index.md`: Doku-Routing-Index (hier findest du die passenden Dokus)
+8. On-Demand (nicht bei jedem /prime volltextladen, aber wissen dass es da ist): `data/intel.db` enthält durchsuchbare Meeting-Mitschriften (Fireflies). Abfragen, wenn eine Aufgabe danach fragt — Details im CLAUDE.md-Abschnitt "Intelligenz, Meeting-Datenbank".
 
 ## Zusammenfassung an den Geschäftsführer
 

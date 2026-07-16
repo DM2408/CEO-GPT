@@ -103,11 +103,16 @@ Wir bauen den Mitarbeiter in Teilen auf. Jeder Teil ist für sich nützlich, und
 │   └── _templates/          # Vorlagen für System- und Integrations-Dokus
 ├── module-installs/         # Fähigkeiten zum Einrichten
 │   ├── absicherung/         # Versionskontrolle, Backup, Doku-System (installiert)
-│   └── kontext-v1/          # Kontext-Interview und Aufbau (installiert)
+│   ├── kontext-v1/          # Kontext-Interview und Aufbau (installiert)
+│   ├── daten-v1/            # Zahlen-Pipeline (pausiert, siehe unten)
+│   └── intelligenz-v1/      # Meeting-/Chat-Gedächtnis (installiert)
+├── data/                    # Lokale Datenbanken (nie committen, .gitignored)
+│   └── intel.db             # Meeting-Mitschriften, Slack-Nachrichten, Team-Register
 ├── plans/                   # Pläne aus /create-plan
 ├── outputs/                 # Fertige Arbeit, Reports, Analysen
 ├── reference/               # Vorlagen und wiederverwendbare Muster
 ├── scripts/                 # Automatisierungs-Skripte (kommen mit neuen Fähigkeiten)
+│   └── intel/               # Intelligenz-Sammler (Fireflies, Einordnung, Orchestrator)
 └── shares/                  # Verpackte Systeme zum Weitergeben (aus /share)
 ```
 
@@ -237,3 +242,14 @@ Wenn ja, dann pflegen. Diese Datei muss immer den aktuellen Stand deines CEO-GPT
 - Ergebnisse in `outputs/`, geordnet nach Typ
 - Wiederverwendbares in `reference/`
 - API-Keys in `.env`, diese Datei niemals committen
+- Lokale Datenbanken in `data/`, ebenfalls niemals committen (steht in `.gitignore`)
+
+## Intelligenz, Meeting-Datenbank
+
+- Datenbank: `data/intel.db` (SQLite)
+- Tabellen: `meetings`, `slack_messages`, `staff_registry`, `collection_log`
+- Meeting-Suche: `title`, `transcript_text`, `summary`, `participants`, `date`
+- Meetings sind automatisch nach Unternehmen getaggt (`stream`: `jerich-transport`, `muellex`, `rmm`, oder `general`), erkannt über Stichwörter im Meeting-Titel
+- Abfragen direkt möglich: `sqlite3 data/intel.db "SELECT title, date, stream FROM meetings ORDER BY date DESC LIMIT 5;"`
+- Sammlung läuft automatisch alle 4 Stunden über einen macOS-Hintergrunddienst (`launchctl list | grep intelligenz` zum Prüfen)
+- Aktuell nur Meetings (Fireflies) angebunden, kein Slack/Teams-Chat (siehe `HISTORY.md` für den Grund)
