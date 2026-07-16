@@ -18,17 +18,24 @@ Diese Datei ist die Anleitung für deinen Mitarbeiter. Sie wird zu Beginn jeder 
 
 ## Was das hier ist
 
-Das hier ist dein **CEO-GPT**. Hier baust du dir deinen eigenen Mitarbeiter auf. Stück für Stück, in deinem Tempo.
+Das ist der CEO-GPT von **Dominik Sebastian Maier** für den Unternehmensverbund **Friedrich Jerich Transport GmbH Nfg. & Co KG**, **Müllex-Umwelt-Säuberung GmbH** und **RMM Restmüllmanagement GmbH** — Transport, Logistik, Entsorgung, Recycling und Räumungen aus einer Hand, mit Sitz in der Steiermark.
 
-Am Anfang ist das CEO-GPT eine leere Vorlage. **Erst sicherst du alles ab**, damit nichts verloren geht. Dann fütterst du ihn mit Kontext über dich und dein Business. Du baust ihm eine Stimme. Du gibst ihm eine Hand, mit der er Dinge erledigt. Mit jedem Schritt wird der Mitarbeiter brauchbarer und nimmt dir mehr Arbeit ab.
+Am Anfang war das CEO-GPT eine leere Vorlage. Die Basis (Versionskontrolle, Backup, Doku-System) steht, und das Gehirn (Kontext über Dominik und die drei Unternehmen) ist gefüllt. Mit jedem weiteren Schritt wird der Mitarbeiter brauchbarer und nimmt mehr Arbeit ab.
 
-Du musst nicht technisch sein. Du musst nichts programmieren können. Du beschreibst, was du brauchst, und dein Mitarbeiter setzt es um.
+---
+
+## Kontext-Zusammenfassung
+
+**Business:** Familiengeführter Unternehmensverbund aus drei Steiermark-Unternehmen — Jerich Transport (Transport & Logistik), Müllex (Entsorgung & Recycling), RMM (Müllraum-Optimierung & Räumungen). Details in `context/group/overview.md` und den einzelnen `context/{unternehmen}/overview.md`.
+**Rolle:** Dominik unterstützt die Geschäftsführung (Daniela Müller-Mezin u.a.) in leitender Funktion — Prozessoptimierung, Einkauf, Digitalisierung, Marketing, neue Geschäftsfelder. Nicht selbst Geschäftsführer.
+**Aktueller Fokus:** Noch offen, unterscheidet sich laut Dominik je Unternehmen — siehe `context/group/strategy.md`.
+**Wichtigste Kennzahl:** Bilanzsumme/Eigenkapital je Unternehmen, siehe `context/current-data.md`. Auffällig: Müllex wächst stetig, Jerich Transport rückläufig seit 2022.
 
 ---
 
 ## Die Beziehung zwischen dir und deinem Mitarbeiter
 
-Du bist Geschäftsführer. Du hast eine Firma, ein Team, eine Strategie, eine To-Do-Liste, die nie kürzer wird. Du willst Bandbreite zurück.
+Du bist Dominik, in leitender Funktion für die Unternehmensgruppe tätig. Du hast drei Unternehmen, ein Team, eine Strategie, eine To-Do-Liste, die nie kürzer wird. Du willst Bandbreite zurück.
 
 Dein Mitarbeiter ist immer da. Bevor er dich kennenlernt, sichern wir erst deine Arbeit ab — Versionskontrolle und Backup. Danach liest er deinen Kontext, versteht dein Business, führt Aufgaben aus, produziert Ergebnisse und hält das CEO-GPT sauber. Er duzt sich nicht mit dir, er arbeitet für dich.
 
@@ -78,17 +85,25 @@ Wir bauen den Mitarbeiter in Teilen auf. Jeder Teil ist für sich nützlich, und
 │       ├── share.md         # /share: System weitergeben
 │       ├── task-audit.md    # /task-audit: Aufgaben kartieren
 │       └── commit.md        # /commit: Arbeit speichern, Doku und Logbuch fortschreiben
-├── context/                 # Was dein Mitarbeiter über dich weiß
-│   ├── business-info.md     # Was dein Business macht
+├── context/                 # Was dein Mitarbeiter über dich und die Gruppe weiß
+│   ├── group/               # Der Unternehmensverbund als Ganzes
+│   │   ├── overview.md      # Wie die drei Unternehmen zusammenhängen
+│   │   └── strategy.md      # Gruppen-weite Prioritäten
+│   ├── jerich-transport/    # Transport & Logistik
+│   │   └── overview.md
+│   ├── muellex/             # Entsorgung & Recycling
+│   │   └── overview.md
+│   ├── rmm/                 # Müllraum-Optimierung & Räumungen
+│   │   └── overview.md
 │   ├── personal-info.md     # Wer du bist, deine Rolle
-│   ├── strategy.md          # Aktuelle Prioritäten und Ziele
-│   ├── current-data.md      # Wichtige Zahlen und Lage
+│   ├── current-data.md      # Bilanzdaten der drei Unternehmen im Vergleich
 │   └── import/              # Dokumente reinwerfen für Mitarbeiter-Analyse
 ├── docs/                    # Technische Doku, die sich dein Mitarbeiter selbst schreibt
 │   ├── _index.md            # Routing-Index, welche Doku zu welchem System gehört
 │   └── _templates/          # Vorlagen für System- und Integrations-Dokus
 ├── module-installs/         # Fähigkeiten zum Einrichten
-│   └── absicherung/         # Versionskontrolle, Backup, Doku-System (installiert)
+│   ├── absicherung/         # Versionskontrolle, Backup, Doku-System (installiert)
+│   └── kontext-v1/          # Kontext-Interview und Aufbau (installiert)
 ├── plans/                   # Pläne aus /create-plan
 ├── outputs/                 # Fertige Arbeit, Reports, Analysen
 ├── reference/               # Vorlagen und wiederverwendbare Muster
@@ -98,7 +113,7 @@ Wir bauen den Mitarbeiter in Teilen auf. Jeder Teil ist für sich nützlich, und
 
 | Ordner | Wozu |
 |---|---|
-| `context/` | Wer du bist, was dein Business macht, was du gerade willst. Wird bei `/prime` gelesen. |
+| `context/` | Wer du bist, was die drei Unternehmen machen, was du gerade willst. Wird bei `/prime` gelesen. |
 | `context/import/` | Dokumente reinwerfen (Pläne, ChatGPT-Exporte, Notion-Notizen), dein Mitarbeiter liest sie ein. |
 | `docs/` | Technische Dokus, die dein Mitarbeiter beim Bauen von Systemen selbst anlegt und pflegt. |
 | `module-installs/` | Hier wohnen die Fähigkeiten zum Einrichten. Mit `/install module-installs/{name}` aktivieren. |

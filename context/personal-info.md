@@ -1,41 +1,45 @@
 # Persönliche Info
 
-> Diese Datei beschreibt, wer du bist und wofür dieses CEO-GPT dich unterstützen soll. Dein Mitarbeiter liest sie bei `/prime`, um deine Rolle zu kennen und die Hilfe darauf zuzuschneiden.
+> Diese Datei beschreibt, wer du bist und wofür dieses CEO-GPT dich unterstützen soll.
 
 ---
 
 ## Wie das zusammenhängt
 
-- **`business-info.md`** beschreibt das Business drumherum
+- **`group/overview.md`** und die einzelnen `{unternehmen}/overview.md` beschreiben die Unternehmen
 - **Diese Datei** beschreibt deine Rolle darin
-- **`strategy.md`** beschreibt, worauf du gerade hinarbeitest
-- **`current-data.md`** zeigt die Kennzahlen, die deine Entscheidungen tragen
+- **`group/strategy.md`** beschreibt gruppen-weite Prioritäten
+- **`current-data.md`** zeigt die Kennzahlen aller drei Unternehmen
 
 ---
 
 ## Wer du bist
 
-**Name:** <Vorname>
-**Rolle:** <Geschäftsführer, Gründer, Operations, Marketing, etc.>
-
-<Ein bis zwei Sätze, was du im Business tust.>
+**Name:** Dominik Sebastian Maier
+**Rolle:** Leitende Funktion innerhalb der Unternehmensgruppe (Jerich Transport, Müllex, RMM) — unterstützt die Geschäftsführung, bist aber nicht selbst Geschäftsführer.
 
 ## Was du machst
 
-<Was sind deine Hauptverantwortungen? Wo geht der Großteil deiner Zeit hin? Welche Entscheidungen landen auf deinem Tisch?>
-
-## Was du nicht machst
-
-<Was liegt bei anderen im Team oder ist explizit nicht deine Baustelle?>
+- Organisatorische Unterstützung der Geschäftsführung
+- Optimierung interner Abläufe / Prozessoptimierung
+- Koordination verschiedenster Projekte (intern und extern)
+- Lieferanten- und Einkaufsmanagement
+- Digitalisierung von Prozessen
+- Marketing- und Social-Media-Betreuung
+- Entwicklung neuer Dienstleistungen / Geschäftsfelder
+- Begleitung von Investitionsprojekten
+- Unterstützung verschiedener Fachbereiche bei strategischen Entscheidungen
 
 ## Wofür du diesen CEO-GPT nutzen willst
 
-<Was wäre am wertvollsten? Analysen, Content, Strategie, Operations, Automatisierung, etwas anderes?>
+In erster Linie eine Assistenz, die dir Alltagskram abnimmt — Mails, Terminplanung und Ähnliches — plus Analysen zu den drei Unternehmen.
 
 ## Hintergrund
 
-<Etwas zu deinen Skills, deinem Arbeitsstil, deinen Vorlieben? Eher technisch oder nicht? Allein oder im Team?>
+Verbindet organisatorisches Geschick, wirtschaftliches Denken und strategische Planung. Sieht die Arbeit als Verantwortung gegenüber Mitarbeitern, Kunden und Umwelt, nicht nur als Job.
+
+**Noch offen:** genauer Zeit-Split operativ/strategisch, technischer Hintergrund, alleine oder im Team unterwegs — bei Gelegenheit nachfragen.
 
 ---
 
-_Halt das knapp. Genug, damit dein Mitarbeiter deine Lage versteht, keine ausführliche Biografie._
+_Halt das knapp. Genug, damit dein Mitarbeiter deine Lage versteht._

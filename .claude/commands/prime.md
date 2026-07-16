@@ -5,10 +5,12 @@
 ## Was du tust
 
 1. Lies `CLAUDE.md` vollständig
-2. Lies alle Dateien in `context/` durch
-3. Wenn `context/import/` Dateien enthält, schau auch dort rein
-4. `HISTORY.md`: CEO-GPT-Logbuch (was wurde gebaut, wann, von wem)
-5. `docs/_index.md`: Doku-Routing-Index (hier findest du die passenden Dokus)
+2. Lies `context/group/overview.md` und `context/group/strategy.md` (die Unternehmensgruppe als Ganzes)
+3. Lies `context/jerich-transport/overview.md`, `context/muellex/overview.md` und `context/rmm/overview.md` (die drei Unternehmen)
+4. Lies `context/personal-info.md` und `context/current-data.md`
+5. Wenn `context/import/` Dateien enthält, schau auch dort rein
+6. `HISTORY.md`: CEO-GPT-Logbuch (was wurde gebaut, wann, von wem)
+7. `docs/_index.md`: Doku-Routing-Index (hier findest du die passenden Dokus)
 
 ## Zusammenfassung an den Geschäftsführer
 
