@@ -16,3 +16,8 @@
 - `.gitignore` und `.env.example` angelegt, Anthropic-Key für Hintergrund-Automatisierung gesetzt
 - Erster Commit gemacht, mit GitHub verbunden (`github.com/DM2408/CEO-GPT`, privat) und gepusht
 - Doku-System (`docs/`) und `/commit` Befehl aufgesetzt
+
+## Test
+
+### Absicherung Test
+- Den /commit Ablauf getestet
